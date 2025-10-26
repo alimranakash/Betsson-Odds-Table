@@ -1,0 +1,19 @@
+{
+    "authors": [
+        {
+            "name": "Worzen",
+            "email": "hello@worzen.com"
+        }
+    ],
+    "require": {
+        "codexpert/plugin": "dev-master"
+    },
+    "autoload": {
+        "psr-4": {
+            "Worzen\\Betsson_Odds_Table\\" : "classes/",
+            "Worzen\\Betsson_Odds_Table\\App\\" : "app/",
+            "Worzen\\Betsson_Odds_Table\\API\\" : "api/"
+        },
+        "files": [ "inc/functions.php" ]
+    }
+}
